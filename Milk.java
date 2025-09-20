@@ -1,0 +1,3 @@
+interface Milk {
+    void addMilk();
+}
